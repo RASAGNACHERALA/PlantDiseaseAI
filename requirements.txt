@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+tensorflow
+opencv-python
+pillow
+numpy
+pandas
+plotly
+python-dotenv
